@@ -27,4 +27,6 @@ ________________________________________________________________________________
 
 Hemos usado la herramienta "lucidchart" que proporciona GoogleDrive para poder realizar diferentes tipos de esquemas.
 
+(En el esquema sólo aparecen las relaciones pero no las cardinalidades de las mismas).
+
 [Link DIAGRAMA PROVISIONAL E/R](https://www.lucidchart.com/invitations/accept/1a1935ab-00ab-4dc1-beaf-5166c90e112a)
