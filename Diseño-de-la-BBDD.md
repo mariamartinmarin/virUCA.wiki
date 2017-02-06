@@ -16,6 +16,15 @@ En el siguiente apartado, se van a describir los objetos que formarán parte de 
 
 * **Partida**: Vamos a dotar al sistema de la capacidad de recuperar una partida ya iniciada y que no ha dado tiempo de finalizar en el transcurso de una sesión docente. Necesitaremos guardar: fecha de inicio de partida, saber si está acabada o no, grupos que participan (2,3,4 ...), turno (grupo que tiene el turno en ese momento), si está acabada o no, etc.
 
-* **Histórico**: Guardaremos las preguntas que se han ido realizando en las partidas. De esta manera, utilizaremos este histórico para que las preguntas no se repitan en una misma sesión de juego. En una primera iteración, podemos obviar esta comprobación con la idea de tener el juego operativo lo antes posible; en una primera iteración, se dejaría que la pregunta apareciera por pantalla y que el profesor la pase si ya ha salido con anterioridad. No obstante, es necesario ir guardando el histórico para que en la iteración posterior se perfeccione el sistema, y sea este el que discrimine la pregunta. Para el histórico necesitaremos saber: pregunta que se realizó, partida a la que pertenece, contestación del alumno, fecha, etc.
+* **CursoPartida**: Guardaremos las preguntas que se han ido realizando en las partidas. De esta manera, utilizaremos este histórico para que las preguntas no se repitan en una misma sesión de juego. En una primera iteración, podemos obviar esta comprobación con la idea de tener el juego operativo lo antes posible; en una primera iteración, se dejaría que la pregunta apareciera por pantalla y que el profesor la pase si ya ha salido con anterioridad. No obstante, es necesario ir guardando el histórico para que en la iteración posterior se perfeccione el sistema, y sea este el que discrimine la pregunta. Para el histórico necesitaremos saber: pregunta que se realizó, partida a la que pertenece, contestación del alumno, fecha, etc.
 
 * **Acceso**: Se necesitará guardar los accesos que se hacen al sistema por parte de los usuarios, con la idea de tener un registro de seguridad de toda persona que accede al sistema. Por cada acceso será necesario almacenar: fecha, hora, usuario, IP desde la que se accede, etc.
+
+______________________________________________________________________________________________________________________
+
+### 2. Diagrama E/R provisional.
+---------------------------
+
+Hemos usado la herramienta "lucidchart" que proporciona GoogleDrive para poder realizar diferentes tipos de esquemas.
+
+[Link DIAGRAMA PROVISIONAL E/R](https://www.lucidchart.com/invitations/accept/1a1935ab-00ab-4dc1-beaf-5166c90e112a)
