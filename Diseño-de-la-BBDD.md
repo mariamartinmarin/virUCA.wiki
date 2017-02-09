@@ -24,6 +24,8 @@ En el siguiente apartado, se van a describir los objetos que formarán parte de 
 
 * **Curso**: Necesitamos guardar en el sistema el Curso Académico de los alumnos que participan en el juego. El curso académico, además, estará relacionado con la titulación que cursa el alumno y con la asignatura en cuestión. Un alumno, podrá estar relacionado con más de un curso académico, imaginemos un alumno que esté cursando dos asignaturas de una misma titulación y que en ambas asignaturas se esté usando "VirUCA" como complemento docente. También hay que tener en cuenta que pueden existir alumnos repetidores, ya que, a priori, no es necesario que los alumnos sean eliminados del sistema cuando acaba un año académico.
 
+* **AlumnosCursos**: Es necesario saber, que un alumno podrá aparecer en más de una asignatura y/o curso académico, y que en un mismo curso académico (obviamente) podrán coexistir varios alumnos. Subyace la necesidad de crear una tercera tabla en la BBDD que relacione los "Alumnos" y los "Cursos".
+
 * **Acceso**: Se necesitará guardar los accesos que se hacen al sistema por parte de los usuarios, con la idea de tener un registro de seguridad de toda persona que accede al sistema. Por cada acceso será necesario almacenar: fecha, hora, usuario, IP desde la que se accede, etc.
 
 ______________________________________________________________________________________________________________________
