@@ -30,7 +30,7 @@ En el siguiente apartado, se van a describir los objetos que formarán parte de 
 
 ______________________________________________________________________________________________________________________
 
-### 2. Diagrama E/R provisional.
+# 2. Diagrama E/R provisional.
 ---------------------------
 
 Hemos usado la herramienta "lucidchart" que proporciona GoogleDrive para poder realizar diferentes tipos de esquemas.
@@ -38,3 +38,34 @@ Hemos usado la herramienta "lucidchart" que proporciona GoogleDrive para poder r
 (En el esquema sólo aparecen las relaciones pero no las cardinalidades de las mismas).
 
 [Link DIAGRAMA PROVISIONAL E/R](https://www.lucidchart.com/invitations/accept/1a1935ab-00ab-4dc1-beaf-5166c90e112a)
+
+_____________________________________________________________________________________________________________________
+
+# 3. Conexión con la BBDD.
+-------------------------
+
+Debemos configurar CODEIGNITER para que realice una conexión automática con la BBDD de la aplicación. Hay que editar el archivo de la BBDD /application/config/database.php de la siguiente manera:
+
+`$db['default'] = array(
+	'dsn'	=> '',
+	'hostname' => 'localhost',
+	'username' => 'root@localhost',
+	'password' => '',
+	'database' => 'viruca',
+	'dbdriver' => 'mysqli',
+	'dbprefix' => '',
+	'pconnect' => FALSE,
+	'db_debug' => (ENVIRONMENT !== 'production'),
+	'cache_on' => FALSE,
+	'cachedir' => '',
+	'char_set' => 'utf8',
+	'dbcollat' => 'utf8_general_ci',
+	'swap_pre' => '',
+	'encrypt' => FALSE,
+	'compress' => FALSE,
+	'stricton' => FALSE,
+	'failover' => array(),
+	'save_queries' => TRUE
+);`
+
+Después, debemos de decirle a CODEIGNITER que conecte a la base de datos de forma automática, para esto, vamos a editar el fichero de configuración autoload.php.
