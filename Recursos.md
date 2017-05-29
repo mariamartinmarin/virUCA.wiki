@@ -7,3 +7,5 @@ En la siguiente página vamos a ir enumerando las URL's de los sitios de los que
 * https://material.io/guidelines/style/color.html#color-color-palette Muy buen aporte para diseño. En el podemos ver qué colores compaginan con qué otros colores. Así obtenemos diseños más amables a la vista del usuario y al mismo tiempo, más atractivos.
 
 * http://phppot.com/jquery/jquery-ajax-inline-crud-with-php/ Cómo aplicar AJAX a un CRUD. (Para tablas sencillas)
+
+* https://www.wpclipart.com/ Imágenes gratuitas. De esta web obtuve las caras del dado.
